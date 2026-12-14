@@ -96,6 +96,33 @@ const projects: Project[] = [
         githubUrl: 'https://github.com/AndrewArocha/patisserie-cafe',
         liveDemoUrl: 'https://www.patisseriecafe.co/',
     },
+
+    {
+        id: 4,
+        title: 'NJX Campaigns',
+        tagline: 'Giveaways and vehicle offers for NJ Auto Xchange.',
+        image: '/projects/njx-home.webp',
+
+        description:
+            'A mobile-first campaign platform for NJ Auto Xchange with a four-round giveaway series and an independent vehicle purchase voucher. Visitors can explore prizes, verify their email, and request an appointment. A Cloudflare Worker and D1 database support intake, email delivery, and a protected staff dashboard, with a drawing studio for rehearsals and recorded results.',
+
+        stack: [
+            'react',
+            'vite',
+            'typescript',
+            'tailwind',
+            'framer',
+        ],
+
+        gallery: [
+            '/projects/njx-home.webp',
+            '/projects/njx-giveaways.webp',
+            '/projects/njx-voucher.webp',
+        ],
+
+        githubUrl: 'https://github.com/AndrewArocha/njx-campaigns',
+        liveDemoUrl: 'https://njxgiveaways.com/',
+    },
 ];
 
 export default projects;

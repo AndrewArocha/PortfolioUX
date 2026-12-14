@@ -253,7 +253,7 @@ useEffect(() => {
             >
               {projects.map((project, index) => {
                 const isSelected = selectedIndex === index;
-                const offset = selectedIndex === -1 ? (index - 1) * 680 : (index - selectedIndex) * 760;
+                const offset = selectedIndex === -1 ? (index - (projects.length - 1) / 2) * 680 : (index - selectedIndex) * 760;
 
                 return (
                   <motion.div
